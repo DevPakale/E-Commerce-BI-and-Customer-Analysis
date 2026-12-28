@@ -102,7 +102,7 @@ Ecommerce_BI_and_Customer_Analytics/
 
 | File | Description |
 | --- | --- |
-| [Cleaned data](E:\Project\project\Ecommerce_BI_and_Customer_Analytics\Data\Cleaned) | Nine cleaned CSV tables |
+| [Cleaned data](Ecommerce_BI_and_Customer_Analytics\Data\Cleaned) | Nine cleaned CSV tables |
 | [Data understanding](Jupyter%20Notebook/data_understanding.ipynb) | Data profiling and quality checks |
 | [Data cleaning](Jupyter%20Notebook/data_cleaning.ipynb) | Cleaning and CSV export |
 | [Create tables](MySQL/Create_Tables.sql) | Table definitions |

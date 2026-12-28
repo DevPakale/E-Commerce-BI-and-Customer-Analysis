@@ -21,7 +21,7 @@ Product revenue is the sum of item prices across the cleaned order-items file, b
 
 ### Executive overview
 
-![Executive overview with monthly revenue, order trends, KPIs and review scores](E:\Project\Ecommerce_BI_and_Customer_Analytics\Assets\Dashboards\Customer_Intelligence.png)
+![Executive overview with monthly revenue, order trends, KPIs and review scores](Customer_Intelligence.png)
 
 ### Customer intelligence
 

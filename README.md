@@ -1,8 +1,7 @@
 # Ecommerce BI and Customer Analytics
 
-An end-to-end business intelligence project using the Brazilian Olist ecommerce datasets. The workflow covers data understanding and cleaning in Python, relational analysis in MySQL, and three Power BI report pages for business and customer insights.
+An end-to-end business intelligence project using the Brazilian Olist ecommerce datasets. The workflow covers data understanding and cleaning in Python, relational analysis in MySQL.
 
-[Download the 19-page analytical report](report/Ecommerce_Analytics_Report.pdf)
 
 ## Executive snapshot
 

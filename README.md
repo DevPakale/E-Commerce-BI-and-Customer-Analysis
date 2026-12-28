@@ -112,7 +112,7 @@ Ecommerce_BI_and_Customer_Analytics/
 | [Customer analysis](Ecommerce_BI_and_Customer_Analytics/MySQL/Customers_Analysis.sql) | Repeat purchase, RFM and cohort queries |
 | [Workbench model](Ecommerce_BI_and_Customer_Analytics/MySQL/MySQL_Ecommerce.mwb) | Editable database model |
 | [Power BI report](Ecommerce_BI_and_Customer_Analytics/Power%20BI/Ecommerce%20BI%20and%20Customer%20Analysis.pbix) | Interactive dashboard |
-| [Analytical report](Ecommerce_BI_and_Customer_Analytics/report/Ecommerce_Analytics_Report.pdf) | 19-page report with findings, definitions and recommendations |
+| [Analytical report](Ecommerce_BI_and_Customer_Analytics/Report/Ecommerce_Analytics_Report.pdf) | 19-page report with findings, definitions and recommendations |
 
 ## Run locally
 

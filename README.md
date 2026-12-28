@@ -103,16 +103,16 @@ Ecommerce_BI_and_Customer_Analytics/
 | File | Description |
 | --- | --- |
 | [Cleaned data](Ecommerce_BI_and_Customer_Analytics/Data/Cleaned/) | Nine cleaned CSV tables |
-| [Data understanding](Jupyter%20Notebook/data_understanding.ipynb) | Data profiling and quality checks |
-| [Data cleaning](Jupyter%20Notebook/data_cleaning.ipynb) | Cleaning and CSV export |
-| [Create tables](MySQL/Create_Tables.sql) | Table definitions |
-| [Load data](MySQL/Load_Data.sql) | CSV import statements |
-| [Database relationships](MySQL/Database_Relation.sql) | Primary and foreign keys |
-| [Business analysis](MySQL/Business_Analysis.sql) | Revenue, orders, sellers and delivery queries |
-| [Customer analysis](MySQL/Customers_Analysis.sql) | Repeat purchase, RFM and cohort queries |
-| [Workbench model](MySQL/MySQL_Ecommerce.mwb) | Editable database model |
-| [Power BI report](Power%20BI/Ecommerce%20BI%20and%20Customer%20Analysis.pbix) | Interactive dashboard |
-| [Analytical report](report/Ecommerce_Analytics_Report.pdf) | 19-page report with findings, definitions and recommendations |
+| [Data understanding](Ecommerce_BI_and_Customer_Analytics/Jupyter%Notebook/data_understanding.ipynb) | Data profiling and quality checks |
+| [Data cleaning](Ecommerce_BI_and_Customer_Analytics/Jupyter%Notebook/data_cleaning.ipynb) | Cleaning and CSV export |
+| [Create tables](Ecommerce_BI_and_Customer_Analytics/MySQL/Create_Tables.sql) | Table definitions |
+| [Load data](Ecommerce_BI_and_Customer_Analytics/MySQL/Load_Data.sql) | CSV import statements |
+| [Database relationships](Ecommerce_BI_and_Customer_Analytics/MySQL/Database_Relation.sql) | Primary and foreign keys |
+| [Business analysis](Ecommerce_BI_and_Customer_Analytics/MySQL/Business_Analysis.sql) | Revenue, orders, sellers and delivery queries |
+| [Customer analysis](Ecommerce_BI_and_Customer_Analytics/MySQL/Customers_Analysis.sql) | Repeat purchase, RFM and cohort queries |
+| [Workbench model](Ecommerce_BI_and_Customer_Analytics/MySQL/MySQL_Ecommerce.mwb) | Editable database model |
+| [Power BI report](Ecommerce_BI_and_Customer_Analytics/Power%20BI/Ecommerce%20BI%20and%20Customer%20Analysis.pbix) | Interactive dashboard |
+| [Analytical report](Ecommerce_BI_and_Customer_Analytics/report/Ecommerce_Analytics_Report.pdf) | 19-page report with findings, definitions and recommendations |
 
 ## Run locally
 

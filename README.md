@@ -68,12 +68,12 @@ These are descriptive results for the supplied historical dataset.
 ## Repository structure
 
 ```text
-Ecommerce BI and Customer Analytics/
+Ecommerce_BI_and_Customer_Analytics/
 ├── Assets/
 │   ├── Dashboards/
-│   │   ├── Executive Overview.png
-│   │   ├── Customer Intelligence.png
-│   │   └── Product and Seller Performance.png
+│   │   ├── Executive_Overview.png
+│   │   ├── Customer_Intelligence.png
+│   │   └── Product_and_Seller_Performance.png
 │   └── MySQL_Ecommerce.png
 ├── Data/
 │   ├── Raw/
@@ -93,7 +93,7 @@ Ecommerce BI and Customer Analytics/
 │   └── Ecommerce BI and Customer Analysis.pbix
 ├── Presentation/
 │   └── Olist_Marketplace_Analytics.pptx
-├── report/
+├── Report/
 │   └── Ecommerce_Analytics_Report.pdf
 └── README.md
 ```

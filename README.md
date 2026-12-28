@@ -21,15 +21,15 @@ Product revenue is the sum of item prices across the cleaned order-items file, b
 
 ### Executive overview
 
-![Executive overview with monthly revenue, order trends, KPIs and review scores](Assets/Dashboards/Screenshot%202026-12-28%20214251.png)
+![Executive overview with monthly revenue, order trends, KPIs and review scores](Assets/Dashboards/Executive%Overview.png)
 
 ### Customer intelligence
 
-![Customer intelligence dashboard with repeat customers, delivery time and state distribution](Assets/Dashboards/Screenshot%202026-12-28%20214306.png)
+![Customer intelligence dashboard with repeat customers, delivery time and state distribution](Assets/Dashboards/Customer%Intelligence.png)
 
 ### Revenue and payment breakdown
 
-![Revenue dashboard with payment mix and average order value by state](Assets/Dashboards/Screenshot%202026-12-28%20214348.png)
+![Revenue dashboard with payment mix and average order value by state](Assets/Dashboards/Product%and%Seller%Performance.png)
 
 The Power BI file also contains a **Product and Seller Performance** page. Dashboard screenshots show rounded values. For definitions and differences between SQL and dashboard denominators, see the [analytical report](report/Ecommerce_Analytics_Report.pdf).
 
@@ -71,9 +71,9 @@ These are descriptive results for the supplied historical dataset.
 Ecommerce BI and Customer Analytics/
 ├── Assets/
 │   ├── Dashboards/
-│   │   ├── Screenshot 2026-12-28 214251.png
-│   │   ├── Screenshot 2026-12-28 214306.png
-│   │   └── Screenshot 2026-12-28 214348.png
+│   │   ├── Executive Overview.png
+│   │   ├── Customer Intelligence.png
+│   │   └── Product and Seller Performance.png
 │   └── MySQL_Ecommerce.png
 ├── Data/
 │   ├── Raw/
@@ -91,6 +91,8 @@ Ecommerce BI and Customer Analytics/
 │   └── MySQL_Ecommerce.mwb.bak
 ├── Power BI/
 │   └── Ecommerce BI and Customer Analysis.pbix
+├── Presentation/
+│   └── Olist_Marketplace_Analytics.pptx
 ├── report/
 │   └── Ecommerce_Analytics_Report.pdf
 └── README.md

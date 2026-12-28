@@ -25,13 +25,13 @@ Product revenue is the sum of item prices across the cleaned order-items file, b
 
 ### Customer intelligence
 
-![Customer intelligence dashboard with repeat customers, delivery time and state distribution](Assets/Dashboards/Customer%Intelligence.png)
+![Customer intelligence dashboard with repeat customers, delivery time and state distribution](Executive_Overview.png)
 
 ### Revenue and payment breakdown
 
-![Revenue dashboard with payment mix and average order value by state](Assets/Dashboards/Product%and%Seller%Performance.png)
+![Revenue dashboard with payment mix and average order value by state](Product_and_Seller_Performance.png)
 
-The Power BI file also contains a **Product and Seller Performance** page. Dashboard screenshots show rounded values. For definitions and differences between SQL and dashboard denominators, see the [analytical report](report/Ecommerce_Analytics_Report.pdf).
+The Power BI file also contains a **Product and Seller Performance** page. Dashboard screenshots show rounded values. For definitions and differences between SQL and dashboard denominators, see the [analytical report](Ecommerce_Analytics_Report.pdf).
 
 ## Database model
 

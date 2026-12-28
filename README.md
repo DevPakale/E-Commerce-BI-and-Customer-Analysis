@@ -35,7 +35,7 @@ The Power BI file also contains a **Product and Seller Performance** page. Dashb
 
 ## Database model
 
-![MySQL Workbench entity relationship diagram](Assets/MySQL_Ecommerce.png)
+![MySQL Workbench entity relationship diagram](MySQL_Ecommerce.png)
 
 Orders link to customer records. Order items link orders, products and sellers. Payments and reviews link to orders. The relationship script defines these foreign keys. Geolocation and category translation are separate tables in the supplied relationship script.
 
